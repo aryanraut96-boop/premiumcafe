@@ -405,3 +405,192 @@ font-size:22px;
 color:#C9A66B;
 
 }
+/* =========================
+   ATMOSPHERE GALLERY
+   ========================= */
+
+.gallery {
+  padding: 120px 90px;
+  background: #f9f7f3;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.gallery-header h2 {
+  font-size: 52px;
+  margin: 18px 0;
+  font-family: 'Playfair Display', serif;
+}
+
+.gallery-header p {
+  color: #666;
+  font-size: 18px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  transition: 0.4s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    padding: 60px 20px;
+  }
+
+  .gallery-header h2 {
+    font-size: 34px;
+  }
+}
+/* =========================
+   TESTIMONIALS
+   ========================= */
+
+.testimonials {
+  padding: 120px 90px;
+  background: #fff;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #c9a66b;
+}
+
+.section-header h2 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.section-header p {
+  color: #777;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: #f9f7f3;
+  padding: 25px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+.testimonial-card p {
+  font-style: italic;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h4 {
+  font-weight: 500;
+  color: #111;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials {
+    padding: 60px 20px;
+  }
+
+  .section-header h2 {
+    font-size: 34px;
+  }
+}
+/* =========================
+   CONTACT / RESERVATION
+   ========================= */
+
+.contact {
+  padding: 120px 90px;
+  background: #111;
+  color: #fff;
+}
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.contact-text h2 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.contact-text p {
+  color: #bbb;
+}
+
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-btn {
+  background: #c9a66b;
+  color: #111;
+  padding: 14px 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-4px);
+  background: #fff;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .contact {
+    padding: 60px 20px;
+  }
+
+  .contact-text h2 {
+    font-size: 34px;
+  }
+}
